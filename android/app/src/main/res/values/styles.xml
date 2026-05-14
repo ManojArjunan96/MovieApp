@@ -1,0 +1,16 @@
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        
+        <!-- Pre-Android 12 -->
+        <item name="android:windowBackground">@drawable/launch_screen</item>
+
+        <!-- Android 12+ -->
+        <item name="android:windowSplashScreenBackground">#0C1D20</item>
+
+        <!-- 👇 ADD THIS LINE -->
+        <item name="android:windowSplashScreenAnimatedIcon">@null</item>
+
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+
+    </style>
+</resources>

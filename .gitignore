@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# iOS
+ios/Pods/
+ios/build/
+DerivedData/
+*.xcarchive
+*.ipa
+
+# Android
+android/build/
+android/app/build/
+android/.gradle/
+*.apk
+*.aab
+
+# logs
+*.log
+
+# macOS
+.DS_Store
